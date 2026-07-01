@@ -1,0 +1,63 @@
+# Metromony App - Features & Screen Flow Spec
+
+## Color Theme & UI style
+- **Primary Accent**: Neon Lime Green (`#C6FF00` or `#D1FF4D`)
+- **Backgrounds**: Sleek Dark Theme (`#0F0F11` or `#121214`), and Light Lime Green (`#D1FF4D`) for the first onboarding screen.
+- **Components**: Glassmorphic cards, modern typography, rounded pill buttons, subtle glow effects.
+
+---
+
+## 1. Onboarding Flow (3 Screens)
+- **Screen 1: Welcome & Discover**
+  - **Style**: Light Lime Green background (as in the provided UI design).
+  - **Content**: Dotted circular lines connecting profile avatars with floating hearts/music notes.
+  - **Heading**: "Discover, Chat, & Find Your Spark." (with "Spark." in a dark badge).
+  - **Subheading**: "Unveil Your Quirks, Passions, And Adventures. Let's Match, Chat, and Explore..."
+  - **CTA**: "Get Started" black pill button.
+- **Screen 2: Custom Matchmaking**
+  - **Style**: Dark theme with neon accents.
+  - **Content**: Visual cards indicating matching criteria (Personality, Interests, Values).
+  - **Heading**: "Matches Tailored to Your Values."
+  - **Subheading**: "Go beyond looks. Connect based on shared beliefs, family values, and lifestyle preferences."
+- **Screen 3: Express & Connect**
+  - **Style**: Dark theme with neon accents.
+  - **Content**: Visual messaging bubbles and interactive sparks showing smooth chat concept.
+  - **Heading**: "Start the Conversation."
+  - **Subheading**: "Break the ice with customized prompts and express interests directly."
+
+---
+
+## 2. Comprehensive Registration Flow (8 Screens for Matrimonial Data)
+To create a complete matrimonial profile, the user progresses through 8 step-by-step screens:
+- **Screen 1: Personal Basics**
+  - Full Name, Gender selection (Male/Female/Other), Date of Birth, and Relationship Status (Never Married, Divorced, Widowed, Awaiting Divorce).
+- **Screen 2: Contact & Location**
+  - Phone Number, Email, Country of Residence, State, City, and Citizenship status.
+- **Screen 3: Religion & Ancestry**
+  - Religion (Hindu, Muslim, Christian, Sikh, Buddhist, Jain, etc.), Mother Tongue, Caste/Sect, and Gothra/Ancestry (optional).
+- **Screen 4: Education & Profession**
+  - Highest Education level (Undergraduate, Postgraduate, Doctorate, etc.), College Name, Occupation/Job Title, Company Name, and Annual Income range.
+- **Screen 5: Physical & Lifestyle Preferences**
+  - Height (in cm/ft), Physical Status (Normal/Physically Challenged), Diet (Veg, Non-Veg, Vegan, Eggetarian), Smoking & Drinking preferences.
+- **Screen 6: Family Details**
+  - Family Values (Orthodox, Traditional, Moderate, Liberal), Family Type (Nuclear, Joint), Family Status (Middle Class, Upper Middle Class, Rich, Affluent), Father's and Mother's Occupation.
+- **Screen 7: Partner Preferences**
+  - Age Range (min/max), Height Range (min/max), Expected Religion/Mother Tongue, and Occupation/Income expectations.
+- **Screen 8: Profile Showcase & Bio**
+  - Photo upload placeholder cards (support for multiple photos), a personal "About Me" Bio, and selectable Interest Tags (e.g., Music, Cooking, Anime, Travel).
+
+---
+
+## 3. Dashboard & Core App Features
+- **Main Home Feed (Swipe & Browse)**:
+  - Gorgeous vertical feed of potential matches with a big, immersive image.
+  - User details overlay: Name, age, profession, short bio, and tag pills.
+  - Action buttons: Dislike/Pass button (White circle with 'X'), Like/Connect button (Neon Green circle with Heart).
+- **Following / For You Sub-tabs**:
+  - Horizontal swipe or top tab controls to filter matches.
+- **Translucent Bottom Navigation Bar**:
+  - Home (Feed)
+  - Liked / Saved Matches
+  - Add/Post (Quick status or photo update)
+  - Inbox / Chat List
+  - Profile Page / Account Settings
